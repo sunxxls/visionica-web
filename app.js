@@ -7,7 +7,7 @@
    Es el link del archivo dentro de tu Release en GitHub, por ejemplo:
    https://github.com/TU_USUARIO/visionica/releases/download/v3.1.0/visionica.apk
    --------------------------------------------------------- */
-const DOWNLOAD_URL = "https://github.com/sunxxls/Visionica#%EF%B8%8F-visionica";
+const DOWNLOAD_URL = "https://github.com/sunxxls/Visionica/releases/download/v3.1.0/visionica.apk";
 
 const downloadReady = !DOWNLOAD_URL.includes("TU_USUARIO");
 
