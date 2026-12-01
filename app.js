@@ -5,7 +5,7 @@
 /* ---------------------------------------------------------
    1) PEGA AQUÍ EL ENLACE DE DESCARGA DE TU APK
    Es el link del archivo dentro de tu Release en GitHub, por ejemplo:
-   https://github.com/TU_USUARIO/visionica/releases/download/v1.0/visionica.apk
+   https://github.com/TU_USUARIO/visionica/releases/download/v3.1.0/visionica.apk
    --------------------------------------------------------- */
 const DOWNLOAD_URL = "https://github.com/sunxxls/Visionica#%EF%B8%8F-visionica";
 
